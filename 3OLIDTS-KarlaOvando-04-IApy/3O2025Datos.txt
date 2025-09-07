@@ -1,0 +1,7 @@
+Nombres: michelle
+Apellidos: ovando
+Edad: 12 anios
+Estatura: 123
+Telefono: 123456789
+Genero: Mujer
+----------------------------------------

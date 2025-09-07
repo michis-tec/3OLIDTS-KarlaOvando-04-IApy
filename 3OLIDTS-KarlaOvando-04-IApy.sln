@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "3OLIDTS-KarlaOvando-04-IApy", "3OLIDTS-KarlaOvando-04-IApy\3OLIDTS-KarlaOvando-04-IApy.pyproj", "{251EDF43-2398-4BE7-842B-9AB8C2766389}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{251EDF43-2398-4BE7-842B-9AB8C2766389}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{251EDF43-2398-4BE7-842B-9AB8C2766389}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {282B511C-08B4-444C-A0C1-CAE3C3954DFE}
+	EndGlobalSection
+EndGlobal
